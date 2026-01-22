@@ -1,0 +1,21 @@
+{
+  "entries": [
+    {
+      "address": "192.168.1.1",
+      "timeout": 100
+    },
+    {
+      "address": "4.4.4.4",
+      "timeout": 100
+    },
+    {
+      "address": "80.80.80.80",
+      "timeout": 250
+    },
+    {
+      "address": "news.bbc.co.uk",
+      "timeout": 250
+    }
+  ],
+  "logFile": "c:\\temp\\ping.log"
+}
