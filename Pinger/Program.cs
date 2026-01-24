@@ -52,7 +52,7 @@ public class Program
         {
             var result = groups.Ping();
             
-            var times = new StringBuilder();
+            var times = new StringBuilder(DateTime.Now.ToString("G")+" - ");
             for (var index = 0; index < result.Times.Length; index++)
             {
                 times.AppendFormat($"{result.Times[index]}{(result.InError[index] ? "!" : "")} ".PadRight(5));
